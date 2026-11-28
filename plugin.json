@@ -1,0 +1,42 @@
+{
+  "name": "db-number-bar",
+  "author": "WJK",
+  "url": "https://github.com/zgp2686/siyuan-db-number-format",
+  "version": "3.2.0",
+  "minAppVersion": "3.8.5",
+  "backends": [
+    "all"
+  ],
+  "frontends": [
+    "all"
+  ],
+  "settingsWindow": false,
+  "disabledInPublish": true,
+  "displayName": {
+    "default": "Database Number Format",
+    "zh_CN": "数据库数字格式"
+  },
+  "description": {
+    "default": "Turn database number fields into bars, rings or rating icons, with prefix/suffix units, big-number abbreviation, hover details and conditional markers.",
+    "zh_CN": "把数据库数字字段渲染为条形图、环形图或星级图标，支持单位前后缀、大数缩写、悬停详情与条件着色标记。"
+  },
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "keywords": [
+    "数据库",
+    "数字格式",
+    "条形图",
+    "圆形图",
+    "星级",
+    "思源图标",
+    "悬停详情",
+    "属性视图",
+    "attribute view",
+    "number format",
+    "rating"
+  ],
+  "readme": {
+    "default": "README.md",
+    "zh_CN": "README_zh_CN.md"
+  }
+}
