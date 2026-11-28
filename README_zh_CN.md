@@ -31,11 +31,10 @@
 
   <div style="display:block;width:100%;max-width:100%;margin-top:28px;padding:24px 24px 20px;box-sizing:border-box;border-radius:18px;background:#fff;border:1px solid #d7e6df;">
     <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:0 0 6px;">
-      <h2 style="margin:0;font-size:23px;color:#285d4f;">版本更新</h2>
+      <h2 style="margin:0;font-size:23px;color:#285d4f;">版本更新内容</h2>
       <span style="display:inline-block;padding:3px 10px;border-radius:999px;background:#e8f5ee;color:#2b7a60;font-size:13px;font-weight:600;">v3.2.0</span>
     </div>
-    <p style="margin:0 0 10px;color:#688077;font-size:13px;">本次更新聚焦设置面板体验与图标能力：</p>
-    <div style="color:#4d6259;font-size:14px;">
+    <div style="margin-top:8px;color:#4d6259;font-size:14px;">
       <p style="margin:0 0 6px;">• 设置面板更紧凑，常规屏幕内可完整显示</p>
       <p style="margin:0 0 6px;">• 分组设置支持折叠，数值兜底、悬停详情默认收起</p>
       <p style="margin:0 0 6px;">• 星级图标与达标标记支持调用思源原生图标</p>
