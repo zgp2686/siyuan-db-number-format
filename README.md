@@ -1,7 +1,7 @@
 <div class="sy__outline" style="display:block;width:100%;max-width:100%;margin:0;padding:0 10px 32px;box-sizing:border-box;overflow:hidden;overflow-wrap:anywhere;line-height:1.75;color:#34453f;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif;">
 
   <div style="display:block;width:100%;max-width:100%;margin:6px 0 22px;box-sizing:border-box;">
-    <img src="https://raw.githubusercontent.com/zgp2686/siyuan-db-number-format/main/asset/overview.png" alt="数据库数字格式 3.2 效果总览：原始数据与条形图、圆形图、星级、卡片视图对比" style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #cfe2d9;border-radius:18px;box-shadow:0 10px 28px rgba(62,105,91,.10);box-sizing:border-box;" />
+    <img src="https://cdn.jsdelivr.net/gh/zgp2686/siyuan-db-number-format@3.2.0/asset/overview.png" alt="数据库数字格式 3.2 效果总览：原始数据与条形图、圆形图、星级、卡片视图对比" style="display:block;width:100%;max-width:100%;height:auto;border:1px solid #cfe2d9;border-radius:18px;box-shadow:0 10px 28px rgba(62,105,91,.10);box-sizing:border-box;" />
   </div>
 
   <h2 style="margin:0 0 14px;font-size:23px;color:#285d4f;">产品介绍</h2>
@@ -62,11 +62,11 @@
     <p style="margin:0 0 18px;color:#7a6b55;">制作不易，赞助作者吃一包辣条或者喝杯咖啡 🤝</p>
     <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:18px;">
       <div style="flex:0 1 210px;min-width:150px;">
-        <img src="https://raw.githubusercontent.com/zgp2686/siyuan-db-number-format/main/asset/pay-alipay.jpg" alt="支付宝赞赏码" style="display:block;width:100%;max-width:210px;height:300px;margin:0 auto 8px;object-fit:contain;background:#fff;border-radius:12px;border:1px solid #e6dcc8;box-sizing:border-box;" />
+        <img src="https://cdn.jsdelivr.net/gh/zgp2686/siyuan-db-number-format@3.2.0/asset/pay-alipay.jpg" alt="支付宝赞赏码" style="display:block;width:100%;max-width:210px;height:300px;margin:0 auto 8px;object-fit:contain;background:#fff;border-radius:12px;border:1px solid #e6dcc8;box-sizing:border-box;" />
         <p style="margin:0;color:#8a7658;font-size:13px;">支付宝扫一扫</p>
       </div>
       <div style="flex:0 1 210px;min-width:150px;">
-        <img src="https://raw.githubusercontent.com/zgp2686/siyuan-db-number-format/main/asset/pay-wechat.png" alt="微信赞赏码" style="display:block;width:100%;max-width:210px;height:300px;margin:0 auto 8px;object-fit:contain;background:#fff;border-radius:12px;border:1px solid #e6dcc8;box-sizing:border-box;" />
+        <img src="https://cdn.jsdelivr.net/gh/zgp2686/siyuan-db-number-format@3.2.0/asset/pay-wechat.png" alt="微信赞赏码" style="display:block;width:100%;max-width:210px;height:300px;margin:0 auto 8px;object-fit:contain;background:#fff;border-radius:12px;border:1px solid #e6dcc8;box-sizing:border-box;" />
         <p style="margin:0;color:#8a7658;font-size:13px;">微信扫一扫</p>
       </div>
     </div>
@@ -74,5 +74,6 @@
 
   <p style="margin:24px 0 0;text-align:center;color:#7b8d86;font-size:13px;">数据库数字格式 · v3.2.0 · 作者 WJK</p>
 </div>
+
 
 
